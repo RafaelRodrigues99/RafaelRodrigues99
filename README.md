@@ -10,6 +10,12 @@ I used non-blocking state machines to handle both RS-485 interfaces. In a **24-h
 
 **C++ · ESP32 · Modbus RTU · RS-485**
 
+## [DDoS detection from network flows](https://github.com/RafaelRodrigues99/ddos-detection)
+
+I compared a neural network and a Random Forest on 33,463 held-out flows from CIC-IDS2017. Both flagged one benign flow by mistake. The neural network missed four DDoS flows and the forest missed three. The [notebook](https://github.com/RafaelRodrigues99/ddos-detection/blob/main/ddos_detection.ipynb) shows how I prepared the data, evaluated both models and inspected individual predictions.
+
+**Python · TensorFlow/Keras · scikit-learn · pandas**
+
 ## Other projects
 
 | Project | What I built | Tools |
